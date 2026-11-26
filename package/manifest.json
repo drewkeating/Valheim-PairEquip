@@ -1,0 +1,9 @@
+{
+    "name": "PairEquip",
+    "version_number": "1.1.0",
+    "website_url": "https://github.com/drewkeating/Valheim-PairEquip",
+    "description": "Equip or unequip paired weapons and shields with a single hotbar key press. Supports Dual Wield and respects Valheim's native equipment rules.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360"
+    ]
+}
